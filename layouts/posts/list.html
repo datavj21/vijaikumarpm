@@ -1,0 +1,12 @@
+{{- define "main" }}
+<header class="page-header"><h1>{{ .Title }}</h1></header>
+<ul class="ey-list ey-archive">
+  {{- range .Pages.ByDate.Reverse }}
+  <li>
+    <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+    <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2006" }}</time>
+    {{- with .Description }}<span>{{ . }}</span>{{ end }}
+  </li>
+  {{- end }}
+</ul>
+{{- end }}

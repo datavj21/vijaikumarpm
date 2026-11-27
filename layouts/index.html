@@ -1,0 +1,58 @@
+{{- define "main" }}
+{{- $home := site.Params.home }}
+{{- $section := $home.section | default "posts" }}
+{{- $posts := (where site.RegularPages "Section" $section).ByDate.Reverse }}
+{{- $words := 0 }}
+{{- range $posts }}{{ $words = add $words .WordCount }}{{ end }}
+
+<div class="ey-home">
+  <header class="ey-intro">
+    <h1>Hi, I'm <a href="{{ "about/" | relURL }}">{{ $home.name | default site.Title }}</a>.</h1>
+    {{- with $home.lead }}<p>{{ . | markdownify }}</p>{{ end }}
+    {{- with $home.links }}<p>{{ . | markdownify }}</p>{{ end }}
+  </header>
+
+  <section class="ey-block">
+    <h2>Latest <a class="ey-all" href="{{ printf "%s/" $section | relURL }}">All {{ len $posts }} {{ cond (eq (len $posts) 1) "post" "posts" }}</a></h2>
+    <ul class="ey-list">
+      {{- range first 5 $posts }}
+      <li>
+        <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+        {{- with .Description }}<span>{{ . }}</span>{{ end }}
+      </li>
+      {{- end }}
+    </ul>
+  </section>
+
+  {{- $favs := where $posts "Params.tags" "intersect" (slice "favourite") }}
+  {{- with $favs }}
+  <section class="ey-block">
+    <h2>Reader favourites</h2>
+    <ul class="ey-list">
+      {{- range first 5 . }}
+      <li>
+        <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+        {{- with .Description }}<span>{{ . }}</span>{{ end }}
+      </li>
+      {{- end }}
+    </ul>
+  </section>
+  {{- end }}
+
+  {{- with $home.themes }}
+  <section class="ey-block">
+    <h2>Explore by theme <a class="ey-all" href="{{ "start-here/" | relURL }}">Start here</a></h2>
+    <ul class="ey-list">
+      {{- range . }}
+      <li>
+        <a href="{{ .url | relURL }}">{{ .title }}</a>
+        {{- with .blurb }}<span>{{ . }}</span>{{ end }}
+      </li>
+      {{- end }}
+    </ul>
+  </section>
+  {{- end }}
+
+  <p class="ey-stats"><strong>{{ len $posts }}</strong> {{ cond (eq (len $posts) 1) "post" "posts" }} and <strong>{{ lang.FormatNumber 0 $words }}</strong> words so far.</p>
+</div>
+{{- end }}

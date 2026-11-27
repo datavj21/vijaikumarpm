@@ -1,0 +1,38 @@
+/* Reading-first look, layered on PaperMod. PaperMod bundles every file in assets/css/extended/ */
+:root {
+  --main-width: 680px;
+  --ey-body: Charter, "Bitstream Charter", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --ey-ui: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body { font-family: var(--ey-body); font-size: 18px; line-height: 1.7; }
+.post-content, .post-content p { font-size: 18px; line-height: 1.7; }
+h1, h2, h3, .logo, .menu, .page-header h1 { font-family: var(--ey-ui); letter-spacing: -0.01em; }
+
+/* Home */
+.ey-intro h1 { font-size: 2rem; line-height: 1.25; margin: 1rem 0 0.75rem; }
+.ey-intro h1 a { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+.ey-intro p { margin: 0 0 0.9rem; color: var(--content); }
+.ey-intro p a { text-decoration: underline; text-underline-offset: 3px; }
+
+.ey-block { margin-top: 2.4rem; }
+.ey-block h2 { font-size: 1.15rem; margin: 0 0 0.6rem; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
+.ey-all { font-family: var(--ey-ui); font-size: 0.85rem; font-weight: 400; color: var(--secondary); }
+.ey-all:hover { color: var(--primary); }
+
+/* One list style for Latest, Favourites, Themes and the Writing archive */
+.ey-list { list-style: none; margin: 0; padding: 0; }
+.ey-list li { margin: 0 0 0.9rem; }
+.ey-list a { font-weight: 600; text-decoration: underline; text-decoration-color: var(--border); text-underline-offset: 3px; }
+.ey-list a:hover { text-decoration-color: var(--primary); }
+.ey-list span { display: block; color: var(--secondary); font-size: 0.92rem; line-height: 1.5; margin-top: 0.1rem; }
+.ey-archive time { display: block; font-family: var(--ey-ui); font-size: 0.8rem; color: var(--tertiary); }
+
+.ey-stats { margin-top: 3rem; color: var(--secondary); font-size: 0.92rem; }
+
+a:focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; }
+
+@media (max-width: 600px) {
+  body, .post-content, .post-content p { font-size: 17px; }
+  .ey-intro h1 { font-size: 1.6rem; }
+}

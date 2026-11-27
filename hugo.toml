@@ -2,3 +2,56 @@ baseURL = 'https://vijaikumarpm.com/'
 locale = 'en-us'
 title = 'Vijai Kumar'
 theme = 'PaperMod'
+# ---- homepage settings ----
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[params.home]
+  section = "posts"
+  name = "Vijai Kumar"
+  lead = "I lead IT delivery for data and AI programmes. 15+ years in consulting, mostly master data management, Azure data platforms and delivery governance."
+  links = "I [write](/posts/) about how to get these programmes delivered, and share what I learn here. More [about me](/about/)."
+
+[[params.home.themes]]
+  title = "Master data management"
+  blurb = "Getting MDM programmes to land"
+  url = "/start-here/#mdm"
+
+[[params.home.themes]]
+  title = "Data platforms"
+  blurb = "Azure and Snowflake delivery lessons"
+  url = "/start-here/#data-platforms"
+
+[[params.home.themes]]
+  title = "Delivery governance"
+  blurb = "Keeping programmes honest and on track"
+  url = "/start-here/#governance"
+
+[[params.home.themes]]
+  title = "Running AI and data programmes"
+  blurb = "What changes when AI is in scope"
+  url = "/start-here/#ai-delivery"
+
+[[menu.main]]
+  identifier = "start-here"
+  name = "Start here"
+  url = "/start-here/"
+  weight = 10
+
+[[menu.main]]
+  identifier = "writing"
+  name = "Writing"
+  url = "/posts/"
+  weight = 20
+
+[[menu.main]]
+  identifier = "about"
+  name = "About"
+  url = "/about/"
+  weight = 30
+
+[[menu.main]]
+  identifier = "search"
+  name = "Search"
+  url = "/search/"
+  weight = 40
