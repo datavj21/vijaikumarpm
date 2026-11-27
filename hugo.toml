@@ -1,0 +1,4 @@
+baseURL = 'https://vijaikumarpm.com/'
+locale = 'en-us'
+title = 'Vijai Kumar'
+theme = 'PaperMod'
