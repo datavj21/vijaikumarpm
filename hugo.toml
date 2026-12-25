@@ -14,20 +14,48 @@ disableKinds = ['taxonomy', 'term']
   description = "Practical writing on delivering data and AI programmes, for the people who run them."
   headline = "How data and AI programmes get delivered"
   # The opening on the home page. Anything written as a [link](/address/) is shown as a dark bar.
-  statement = "I take data and AI programmes from approved plan to working system. I'm [Vijai Kumar](/about/), Senior Program Manager at [phData](/about/#work), and before that at [Deloitte India](/about/#work)."
-  lead = "I write [articles](/posts/) from more than 15 years in consulting, and pick out [other people's work](/roundups/) worth your time. It's for programme managers, consulting leaders and anyone curious about data and AI."
+  statement = "I take data and AI programmes from approved plan to working system. I'm [Vijai Kumar](/about/), Senior Program Manager at [phData](/about/#work), after earlier roles at [Deloitte](/about/#work) and [EY](/about/#work)."
+  lead = "I write [articles](/posts/) from more than 15 years of delivering programmes, and pick out [other people's work](/roundups/) worth your time. It's for programme managers, consulting leaders and anyone curious about data and AI."
   linkedin = "https://www.linkedin.com/in/vijaikumarpm"
 
-# Where you've worked, newest first. Shown on the About page. "when" is free text.
+# Where you've worked, newest first. Shown as a timeline on the About page.
+# Leave "end" empty for the job you have now.
 [[params.work]]
   company = "phData"
-  role = "Senior Program Manager"
-  when = "Now"
-  about = "A data and AI consultancy focused on Snowflake."
+  roles = ["Senior Program Manager"]
+  start = "2026-09"
+  end = ""
+  when = "September 2026 to now"
 [[params.work]]
-  company = "Deloitte India"
-  role = "Manager"
-  when = "Before that, for over four years"
+  company = "Deloitte"
+  roles = ["Manager", "Senior Consultant"]
+  start = "2022-03"
+  end = "2026-08"
+  when = "March 2022 to August 2026"
+[[params.work]]
+  company = "EY"
+  roles = ["Supervising Associate"]
+  start = "2018-12"
+  end = "2022-03"
+  when = "December 2018 to March 2022"
+[[params.work]]
+  company = "Infinite Computer Solutions"
+  roles = ["Assistant Manager"]
+  start = "2015-09"
+  end = "2018-11"
+  when = "September 2015 to November 2018"
+[[params.work]]
+  company = "WizStreet"
+  roles = ["Co-Founder"]
+  start = "2012-03"
+  end = "2015-08"
+  when = "March 2012 to August 2015"
+[[params.work]]
+  company = "Infinite Computer Solutions"
+  roles = ["Associate"]
+  start = "2010-06"
+  end = "2011-05"
+  when = "June 2010 to May 2011"
 
 # The five programme stages. Posts pick from these with: stages = ["plan", "build"]
 [[params.stages]]
