@@ -1,0 +1,30 @@
+{{- $stages := site.Params.stages }}
+<div class="plan">
+  <div class="plan-head">
+    <span class="plan-label">Pick your stage</span>
+    <div class="cols" role="group" aria-label="Show pieces for a programme stage">
+      {{- range $stages }}<button type="button" data-stage="{{ .id }}" aria-pressed="false">{{ .name }}</button>{{ end }}
+    </div>
+  </div>
+  <ol>
+    {{- range . }}
+    {{- $b := partial "span.html" . }}
+    <li data-stages="{{ delimit (.Params.stages | default slice) " " }}">
+      <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+      <div class="cols track" aria-hidden="true"><i class="bar {{ .Type }}" style="grid-column:{{ $b.start }}/{{ $b.end }}">{{ cond (eq .Type "roundups") "Roundup" "Article" }}</i></div>
+    </li>
+    {{- end }}
+  </ol>
+</div>
+<script>
+{
+  const plan = document.currentScript.previousElementSibling;
+  const buttons = [...plan.querySelectorAll('button')];
+  buttons.forEach(b => b.addEventListener('click', () => {
+    const on = b.getAttribute('aria-pressed') !== 'true';
+    buttons.forEach(x => x.setAttribute('aria-pressed', String(on && x === b)));
+    plan.querySelectorAll('li').forEach(li =>
+      li.classList.toggle('off', on && !li.dataset.stages.split(' ').includes(b.dataset.stage)));
+  }));
+}
+</script>

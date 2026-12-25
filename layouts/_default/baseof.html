@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="{{ site.Language.Locale | default "en-gb" }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{{- $title := cond .IsHome (printf "%s: %s" site.Title site.Params.headline) (printf "%s | %s" .Title site.Title) }}
+{{- $desc := .Description | default site.Params.description }}
+<title>{{ $title }}</title>
+<meta name="description" content="{{ $desc }}">
+<link rel="canonical" href="{{ .Permalink }}">
+<meta property="og:title" content="{{ $title }}">
+<meta property="og:description" content="{{ $desc }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:type" content="{{ cond (in (slice "posts" "roundups") .Type) (cond .IsPage "article" "website") "website" }}">
+<meta name="twitter:card" content="summary">
+{{- range .AlternativeOutputFormats }}{{ if eq .Name "rss" }}
+<link rel="alternate" type="application/rss+xml" href="{{ .Permalink }}" title="{{ site.Title }}">{{ end }}{{ end }}
+<link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
+<link rel="preload" href="{{ "fonts/schibsted-grotesk.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+{{- $css := resources.Get "css/site.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="name" href="{{ "/" | relURL }}">Vijai Kumar</a>
+  <nav aria-label="Main">
+    {{- $here := .RelPermalink }}
+    {{- range site.Menus.main }}
+    <a href="{{ .URL | relURL }}"{{ if hasPrefix $here (.URL | relURL) }} aria-current="page"{{ end }}>{{ .Name }}</a>
+    {{- end }}
+  </nav>
+</header>
+<main id="main">{{ block "main" . }}{{ end }}</main>
+<footer class="foot">
+  <p>Written by Vijai Kumar. The views here are my own and don't represent my employer.</p>
+  <p>{{ with site.Params.linkedin }}<a href="{{ . }}">LinkedIn</a> {{ end }}<a href="{{ "/index.xml" | relURL }}">RSS feed</a> <span>© {{ now.Year }} Vijai Kumar</span></p>
+</footer>
+</body>
+</html>

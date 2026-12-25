@@ -1,0 +1,10 @@
+{{- define "main" }}
+<div class="wrap page">
+  <header class="title"><h1>{{ .Title }}</h1>{{ with .Description }}<p>{{ . }}</p>{{ end }}</header>
+  {{- with .RegularPages.ByDate.Reverse }}
+  <ul class="entries">{{ range . }}{{ partial "entry.html" . }}{{ end }}</ul>
+  {{- else }}
+  <p>The first one is on its way. Until then, <a href="{{ "/topics/" | relURL }}">see the topics I'll be covering</a>.</p>
+  {{- end }}
+</div>
+{{- end }}

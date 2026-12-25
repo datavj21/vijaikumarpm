@@ -1,0 +1,15 @@
+{{- define "main" }}
+<div class="wrap page">
+  <header class="title"><h1>{{ .Title }}</h1><p>{{ .Description }}</p></header>
+  {{- range .RegularPages.ByWeight }}
+  {{- $id := .File.ContentBaseName }}
+  {{- $posts := (where (where site.RegularPages "Type" "in" (slice "posts" "roundups")) "Params.topic" $id).ByDate.Reverse }}
+  <section class="topic" id="{{ $id }}">
+    <div><h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2><p>{{ .Description }}</p></div>
+    <ul>
+      {{- range $posts }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ else }}<li class="none">First piece in progress</li>{{ end }}
+    </ul>
+  </section>
+  {{- end }}
+</div>
+{{- end }}

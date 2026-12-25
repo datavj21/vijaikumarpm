@@ -1,0 +1,8 @@
+{{- define "main" }}
+{{- $posts := (where (where site.RegularPages "Type" "in" (slice "posts" "roundups")) "Params.topic" .File.ContentBaseName).ByDate.Reverse }}
+<div class="wrap page">
+  <header class="title"><h1>{{ .Title }}</h1><p>{{ .Params.question }}</p></header>
+  <div class="prose">{{ .Content }}</div>
+  <ul class="entries">{{ range $posts }}{{ partial "entry.html" . }}{{ else }}<li><p>The first piece on this topic is in progress.</p></li>{{ end }}</ul>
+</div>
+{{- end }}

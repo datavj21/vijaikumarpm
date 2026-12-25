@@ -1,0 +1,15 @@
+{{- /* Timeline of roles. Months are counted from January of the first year. */ -}}
+{{- $jobs := site.Params.work }}
+{{- $first := int (substr (index (last 1 $jobs) 0).start 0 4) }}
+{{- $total := mul (sub (add now.Year 1) $first) 12 }}
+<ol class="work">
+{{- range $jobs }}
+{{- $s := time.AsTime (printf "%s-01" .start) }}
+{{- $e := now }}{{ with .end }}{{ $e = time.AsTime (printf "%s-01" .) }}{{ end }}
+{{- $from := add (mul (sub $s.Year $first) 12) (sub (int $s.Month) 1) }}
+{{- $to := add (mul (sub $e.Year $first) 12) (int $e.Month) }}
+<li><strong>{{ .company }}</strong><span>{{ delimit .roles ", previously " }}</span><span class="when">{{ .when }}</span>
+<div class="life" aria-hidden="true"><i style="margin-left:{{ mul 100 (div (float $from) $total) | printf "%.2f" | safeCSS }}%;width:{{ mul 100 (div (float (sub $to $from)) $total) | printf "%.2f" | safeCSS }}%"></i></div></li>
+{{- end }}
+</ol>
+<p class="years" aria-hidden="true"><span>{{ $first }}</span><span>{{ now.Year }}</span></p>
