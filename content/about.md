@@ -1,9 +1,6 @@
 ---
 title: "About"
 description: "Delivery leader in IT consulting, writing about running data and AI programmes."
-ShowToc: false
-ShowReadingTime: false
-ShowBreadCrumbs: false
 ---
 
 I'm Vijai Kumar, a delivery leader in IT consulting. For more than 15 years I've helped organisations take data and technology programmes from an approved plan to a working system.
@@ -12,7 +9,7 @@ I'm a Senior Program Manager at phData, a data and AI consultancy focused on Sno
 
 ## What I write about
 
-I write about running data platform projects from a project manager's seat: how planning, governance and stakeholder management work when the product is data, and what changes once AI is part of the scope. Posts are grouped by theme on the [Start here](/start-here/) page, and the full list is under [Writing](/posts/).
+I write about running data platform projects from a project manager's seat: how planning, governance and stakeholder management work when the product is data, and what changes once AI is part of the scope. Pieces are grouped by [topic](/topics/). You'll find my own writing under [Articles](/posts/), and other people's work worth reading under [Roundups](/roundups/).
 
 ## Where I'm based
 

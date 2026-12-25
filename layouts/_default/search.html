@@ -1,0 +1,11 @@
+{{- define "main" }}
+<div class="wrap page">
+  <header class="title"><h1>Search</h1></header>
+  <label for="q">Word or phrase</label>
+  <input id="q" type="search" autocomplete="off" data-index="{{ "/index.json" | relURL }}">
+  <p id="found" role="status"></p>
+  <ul class="entries" id="results"></ul>
+</div>
+{{- $js := resources.Get "js/search.js" | minify | fingerprint }}
+<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+{{- end }}

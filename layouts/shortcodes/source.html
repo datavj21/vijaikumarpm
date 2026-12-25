@@ -1,0 +1,5 @@
+<section class="source">
+  <h2><a href="{{ .Get "url" }}">{{ .Get "title" }}</a></h2>
+  <p class="meta">{{ .Get "by" }}</p>
+  {{ .Inner | markdownify }}
+</section>

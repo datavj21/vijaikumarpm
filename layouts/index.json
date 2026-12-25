@@ -1,0 +1,5 @@
+{{- $out := slice }}
+{{- range where site.RegularPages "Type" "in" (slice "posts" "roundups" "topics") }}
+{{- $out = $out | append (dict "title" .Title "url" .RelPermalink "description" .Description "text" (.Plain | truncate 6000)) }}
+{{- end }}
+{{- $out | jsonify }}

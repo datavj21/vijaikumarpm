@@ -1,0 +1,3 @@
+{{- $start := 0 }}{{ $end := 0 }}{{ $mine := .Params.stages | default slice }}
+{{- range $i, $s := site.Params.stages }}{{ if in $mine $s.id }}{{ if not $start }}{{ $start = add $i 1 }}{{ end }}{{ $end = add $i 2 }}{{ end }}{{ end }}
+{{- return dict "start" (cond (gt $start 0) $start 1) "end" (cond (gt $end 0) $end 6) }}

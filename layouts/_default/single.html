@@ -1,0 +1,35 @@
+{{- define "main" }}
+{{- $piece := in (slice "posts" "roundups") .Type }}
+<article>
+  <header class="title {{ if $piece }}band{{ end }}">
+    <div class="wrap">
+      <h1>{{ .Title }}</h1>
+      {{- if $piece }}
+      {{- with .Description }}<p>{{ . }}</p>{{ end }}
+      {{- if .Params.stages }}
+      {{- $mine := .Params.stages }}
+      <ol class="stages" aria-label="Programme stages this covers">
+        {{- range site.Params.stages }}<li{{ if in $mine .id }} class="on"{{ end }}>{{ .name }}{{ if in $mine .id }}<span class="vh"> (covered here)</span>{{ end }}</li>{{ end }}
+      </ol>
+      {{- end }}
+      <p class="meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time>, {{ .ReadingTime }} min read{{ with .Params.readers }}. Written for {{ . | lower }}{{ end }}</p>
+      {{- end }}
+    </div>
+  </header>
+  <div class="wrap body">
+    <div class="prose">{{ .Content }}</div>
+    {{- with .Params.takeaways }}
+    <aside><h2>In short</h2><ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul></aside>
+    {{- end }}
+  </div>
+</article>
+{{- if $piece }}
+{{- $more := first 3 (complement (slice .) (where (where site.RegularPages "Type" "in" (slice "posts" "roundups")) "Params.topic" .Params.topic)) }}
+{{- $topic := site.GetPage (printf "/topics/%s" .Params.topic) }}
+{{- with $topic }}
+<section class="wrap next">
+  <h2>More on <a href="{{ .RelPermalink }}">{{ .Title | lower | replaceRE "\\bai\\b" "AI" | replaceRE "\\bpm\\b" "PM" }}</a></h2>
+  {{- with $more }}<ul>{{ range . }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}</ul>{{ end }}
+</section>
+{{- end }}{{ end }}
+{{- end }}
