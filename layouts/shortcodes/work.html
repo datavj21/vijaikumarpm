@@ -1,0 +1,5 @@
+<ol class="work">
+{{- range site.Params.work }}
+<li><strong>{{ .company }}</strong><div><b>{{ .role }}</b><span>{{ .when }}</span>{{ with .about }}<p>{{ . }}</p>{{ end }}</div></li>
+{{- end }}
+</ol>

@@ -3,8 +3,8 @@
 <section class="band">
   <div class="wrap">
     <div class="intro">
-      <h1>{{ site.Params.headline }}</h1>
-      <p>{{ site.Params.lead }}</p>
+      <h1>{{ site.Params.statement | markdownify }}</h1>
+      <p>{{ site.Params.lead | markdownify }}</p>
     </div>
     {{- with $all }}{{ partial "plan.html" (first 7 .) }}{{ end }}
   </div>

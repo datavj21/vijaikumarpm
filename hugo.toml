@@ -13,9 +13,21 @@ disableKinds = ['taxonomy', 'term']
 [params]
   description = "Practical writing on delivering data and AI programmes, for the people who run them."
   headline = "How data and AI programmes get delivered"
-  lead = "I'm Vijai Kumar. I've spent more than 15 years in consulting, leading data programmes from approved plan to working system. This is where I write down what the plan leaves out."
-  # Add your profile address here and a LinkedIn link appears in the footer.
-  linkedin = ""
+  # The opening on the home page. Anything written as a [link](/address/) is shown as a dark bar.
+  statement = "I take data and AI programmes from approved plan to working system. I'm [Vijai Kumar](/about/), Senior Program Manager at [phData](/about/#work), and before that at [Deloitte India](/about/#work)."
+  lead = "I write [articles](/posts/) from more than 15 years in consulting, and pick out [other people's work](/roundups/) worth your time. It's for programme managers, consulting leaders and anyone curious about data and AI."
+  linkedin = "https://www.linkedin.com/in/vijaikumarpm"
+
+# Where you've worked, newest first. Shown on the About page. "when" is free text.
+[[params.work]]
+  company = "phData"
+  role = "Senior Program Manager"
+  when = "Now"
+  about = "A data and AI consultancy focused on Snowflake."
+[[params.work]]
+  company = "Deloitte India"
+  role = "Manager"
+  when = "Before that, for over four years"
 
 # The five programme stages. Posts pick from these with: stages = ["plan", "build"]
 [[params.stages]]
