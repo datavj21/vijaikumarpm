@@ -19,7 +19,7 @@ Pieces are grouped by [topic](/topics/). You'll find my own writing under [Artic
 
 ## Where I'm based
 
-Trivandrum, Kerala, India.
+Bengaluru, India.
 
 ## Get in touch
 

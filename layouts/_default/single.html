@@ -28,7 +28,7 @@
 {{- $topic := site.GetPage (printf "/topics/%s" .Params.topic) }}
 {{- with $topic }}
 <section class="wrap next">
-  <h2>More on <a href="{{ .RelPermalink }}">{{ .Title | lower | replaceRE "\\bai\\b" "AI" | replaceRE "\\bpm\\b" "PM" }}</a></h2>
+  <h2>More on <a href="{{ .RelPermalink }}">{{ .Title | lower | replaceRE "\\bai\\b" "AI" }}</a></h2>
   {{- with $more }}<ul>{{ range . }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}</ul>{{ end }}
 </section>
 {{- end }}{{ end }}
