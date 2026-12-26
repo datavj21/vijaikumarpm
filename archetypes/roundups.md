@@ -5,7 +5,7 @@ title = '{{ replace .File.ContentBaseName "-" " " | title }}'
 description = 'One sentence on what links these pieces.'
 topic = 'delivery'
 stages = ['plan']
-readers = 'Programme managers'
+readers = 'Program managers'
 +++
 
 Say why these pieces belong together.

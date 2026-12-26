@@ -2,26 +2,26 @@
 date = '2026-12-25'
 draft = false
 title = 'Your AI status report is only as good as your definition of done'
-description = 'AI can count and summarise. It cannot fix teams that mean different things by "done".'
+description = 'AI can count and summarize. It cannot fix teams that mean different things by "done".'
 topic = 'delivery'
 stages = ['build', 'launch']
-readers = 'Project and programme managers'
+readers = 'Project and program managers'
 takeaways = [
   'Replace "completed" with three states: handed off, verified and accepted.',
-  'Let AI gather, count and draft. Choose the colour yourself.',
+  'Let AI gather, count and draft. Choose the color yourself.',
   'Ask the tool to list what has no evidence, not to reassure you.',
 ]
 +++
 
-Every Friday, the dashboard showed green. It summarised dozens of completed tasks and steady progress, and nobody questioned the colour because the data backed it up.
+Every Friday, the dashboard showed green. It summarized dozens of completed tasks and steady progress, and nobody questioned the color because the data backed it up.
 
-Only at the final review did everyone realise what "completed" meant. It meant "handed off". It did not mean "verified". The report went from green to red in a single meeting.
+Only at the final review did everyone realize what "completed" meant. It meant "handed off". It did not mean "verified". The report went from green to red in a single meeting.
 
-Nobody had reported anything false. Each update was true by the standard of the person who wrote it. The report added up answers to different questions and gave the total one colour.
+Nobody had reported anything false. Each update was true by the standard of the person who wrote it. The report added up answers to different questions and gave the total one color.
 
 ## AI repeats the mistake faster
 
-In a 2025 survey by the Association for Project Management, [70% of 1,000 project professionals](https://www.apm.org.uk/news/ai-use-in-project-management-nearly-doubles-in-just-two-years-apm-survey-finds/) said their organisation uses AI. Two years earlier it was 36%. Status reporting is an obvious place to use it, because collecting updates is slow and dull.
+In a 2025 survey by the Association for Project Management, [70% of 1,000 project professionals](https://www.apm.org.uk/news/ai-use-in-project-management-nearly-doubles-in-just-two-years-apm-survey-finds/) said their organization uses AI. Two years earlier it was 36%. Status reporting is an obvious place to use it, because collecting updates is slow and dull.
 
 Now put AI on that Friday report. It reads every ticket, finds dozens marked "completed" and writes a clear, confident paragraph about steady progress. The paragraph is easier to believe than the dashboard was, and just as wrong.
 
@@ -29,7 +29,7 @@ This has already happened to others. One senior project manager [describes](http
 
 ## Split "done" into three words
 
-Agile teams have a name for the fix. A [definition of done](https://www.scrum.org/resources/what-definition-done) is a formal description of the state a piece of work must reach. Many teams have one. A programme needs one that holds across teams, vendors and workstreams, because the programme report adds them all together.
+Agile teams have a name for the fix. A [definition of done](https://www.scrum.org/resources/what-definition-done) is a formal description of the state a piece of work must reach. Many teams have one. A program needs one that holds across teams, vendors and workstreams, because the program report adds them all together.
 
 Three states cover most of it:
 
@@ -43,17 +43,17 @@ Take a customer data migration. When the load finishes, it is handed off. When t
 
 ## Decide what AI may write
 
-Once the words are fixed, AI becomes useful. Give it the gathering and keep the judgement.
+Once the words are fixed, AI becomes useful. Give it the gathering and keep the judgment.
 
 | Part of the report | AI | You |
 | --- | --- | --- |
 | Counting items in each state | Does it | Spot-check a few |
 | Finding items with no evidence | Does it | Chase the owners |
-| Summarising what changed this week | Drafts it | Correct it |
-| Overall colour | Stays out of it | Decide, and give the reason |
+| Summarizing what changed this week | Drafts it | Correct it |
+| Overall color | Stays out of it | Decide, and give the reason |
 | Decisions needed from the sponsor | Suggests | Choose, and ask |
 
-The colour stays with you because it is a promise. It tells the sponsor whether to worry. That depends on things no ticket records, such as what was agreed in a corridor or which supplier has gone quiet.
+The color stays with you because it is a promise. It tells the sponsor whether to worry. That depends on things no ticket records, such as what was agreed in a corridor or which supplier has gone quiet.
 
 An instruction like this one makes the tool work to your definitions:
 
@@ -66,6 +66,6 @@ The third sentence matters most. It turns the tool from something that reassures
 1. Take last week's report and underline every "completed", "done" and "finished".
 2. For each one, ask the owner which state they meant: handed off, verified or accepted.
 3. Rewrite the summary with the three numbers in place of one.
-4. Look at the colour again. Would you still choose it?
+4. Look at the color again. Would you still choose it?
 
-If the colour holds, you have a report you can defend. If it doesn't, you have found out on an ordinary Friday, with time to act, and not at the final review.
+If the color holds, you have a report you can defend. If it doesn't, you have found out on an ordinary Friday, with time to act, and not at the final review.
