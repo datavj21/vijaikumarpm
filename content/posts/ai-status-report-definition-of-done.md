@@ -5,7 +5,7 @@ title = 'Your AI status report is only as good as your definition of done'
 description = 'AI can count and summarise. It cannot fix teams that mean different things by "done".'
 topic = 'delivery'
 stages = ['build', 'launch']
-readers = 'Project and programme managers'
+readers = 'Project and program managers'
 takeaways = [
   'Replace "completed" with three states: handed off, verified and accepted.',
   'Let AI gather, count and draft. Choose the colour yourself.',
@@ -29,7 +29,7 @@ This has already happened to others. One senior project manager [describes](http
 
 ## Split "done" into three words
 
-Agile teams have a name for the fix. A [definition of done](https://www.scrum.org/resources/what-definition-done) is a formal description of the state a piece of work must reach. Many teams have one. A programme needs one that holds across teams, vendors and workstreams, because the programme report adds them all together.
+Agile teams have a name for the fix. A [definition of done](https://www.scrum.org/resources/what-definition-done) is a formal description of the state a piece of work must reach. Many teams have one. A program needs one that holds across teams, vendors and workstreams, because the program report adds them all together.
 
 Three states cover most of it:
 

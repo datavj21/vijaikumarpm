@@ -1,9 +1,9 @@
 ---
 title: "About"
-description: "Delivery leader in data and AI consulting, writing about running data and AI programmes."
+description: "Delivery leader in data and AI consulting, writing about running data and AI programs."
 ---
 
-I'm Vijai Kumar, a delivery leader in data and AI consulting. For more than 15 years I've helped organisations take data and technology programmes from an approved plan to a working system.
+I'm Vijai Kumar, a delivery leader in data and AI consulting. For more than 15 years I've helped organisations take data and technology programs from an approved plan to a working system.
 
 Most of my work has been in master data management, data platforms (Azure, AWS and Snowflake) and delivery governance, and I hold the PMP, SAFe SPC and CBAP certifications.
 

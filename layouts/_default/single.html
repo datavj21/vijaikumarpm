@@ -8,7 +8,7 @@
       {{- with .Description }}<p>{{ . }}</p>{{ end }}
       {{- if .Params.stages }}
       {{- $mine := .Params.stages }}
-      <ol class="stages" aria-label="Programme stages this covers">
+      <ol class="stages" aria-label="Program stages this covers">
         {{- range site.Params.stages }}<li{{ if in $mine .id }} class="on"{{ end }}>{{ .name }}{{ if in $mine .id }}<span class="vh"> (covered here)</span>{{ end }}</li>{{ end }}
       </ol>
       {{- end }}

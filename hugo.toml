@@ -11,11 +11,11 @@ disableKinds = ['taxonomy', 'term']
   unsafe = true
 
 [params]
-  description = "Practical writing on delivering data and AI programmes, for the people who run them."
-  headline = "How data and AI programmes get delivered"
+  description = "Practical writing on delivering data and AI programs, for the people who run them."
+  headline = "How data and AI programs get delivered"
   # The opening on the home page. Anything written as a [link](/address/) is shown as a dark bar.
-  statement = "I take data and AI programmes from approved plan to working system. I'm [Vijai Kumar](/about/), Senior Program Manager at [phData](/about/#work), after earlier roles at [Deloitte](/about/#work) and [EY](/about/#work)."
-  lead = "I write [articles](/posts/) from more than 15 years of delivering programmes, and pick out [other people's work](/roundups/) worth your time. It's for programme managers, consulting leaders and anyone curious about data and AI."
+  statement = "I take data and AI programs from approved plan to working system. I'm [Vijai Kumar](/about/), Senior Program Manager at [phData](/about/#work), after earlier roles at [Deloitte](/about/#work) and [EY](/about/#work)."
+  lead = "I write [articles](/posts/) from more than 15 years of delivering programs, and pick out [other people's work](/roundups/) worth your time. It's for program managers, consulting leaders and anyone curious about data and AI."
   linkedin = "https://www.linkedin.com/in/vijaikumarpm"
 
 # Where you've worked, newest first. Shown as a timeline on the About page.
@@ -57,7 +57,7 @@ disableKinds = ['taxonomy', 'term']
   end = "2011-05"
   when = "June 2010 to May 2011"
 
-# The five programme stages. Posts pick from these with: stages = ["plan", "build"]
+# The five program stages. Posts pick from these with: stages = ["plan", "build"]
 [[params.stages]]
   id = "frame"
   name = "Frame"
