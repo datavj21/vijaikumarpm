@@ -1,5 +1,5 @@
 baseURL = 'https://vijaikumarpm.com/'
-locale = 'en-gb'
+locale = 'en-us'
 title = 'Vijai Kumar'
 enableRobotsTXT = true
 disableKinds = ['taxonomy', 'term']
@@ -14,8 +14,8 @@ disableKinds = ['taxonomy', 'term']
   description = "Practical writing on delivering data and AI programs, for the people who run them."
   headline = "How data and AI programs get delivered"
   # The opening on the home page. Anything written as a [link](/address/) is shown as a dark bar.
-  statement = "I take data and AI programs from approved plan to working system. I'm [Vijai Kumar](/about/), Senior Program Manager at [phData](/about/#work), after earlier roles at [Deloitte](/about/#work) and [EY](/about/#work)."
-  lead = "I write [articles](/posts/) from more than 15 years of delivering programs, and pick out [other people's work](/roundups/) worth your time. It's for program managers, consulting leaders and anyone curious about data and AI."
+  statement = "Hi, I'm [Vijai Kumar](/about/), Sr. Program Manager at [phData](/about/#work), working on data and AI programs."
+  lead = "I share practical insights on managing technology programs, navigating complexity and driving business outcomes."
   linkedin = "https://www.linkedin.com/in/vijaikumarpm"
 
 # Where you've worked, newest first. Shown as a timeline on the About page.

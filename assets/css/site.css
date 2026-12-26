@@ -127,7 +127,7 @@ img{max-width:100%;height:auto}
 .about h1{font-family:var(--sans);margin-bottom:22px}
 .about .prose>p:first-of-type{font:600 1.35rem/1.4 var(--sans);letter-spacing:-.01em}
 .facts img,.facts .photo{display:grid;place-items:center;width:100%;aspect-ratio:1;object-fit:cover;background:var(--band);font-weight:600;text-align:center;padding:20px}
-.facts img{padding:0}
+.facts img{padding:0;height:auto;border:1px solid var(--line)}
 .facts dl{margin:18px 0 0}.facts dl div{border-top:1px solid var(--line);padding-block:10px}
 .facts dt{color:var(--soft);font-size:.93rem}.facts dd{margin:0;font-weight:600}
 .bio{background:var(--bg);border:2px solid var(--mark);padding:18px 22px;font:17px/1.55 var(--sans)}

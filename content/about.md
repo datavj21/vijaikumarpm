@@ -1,11 +1,11 @@
 +++
 title = 'About'
 layout = 'about'
+photo = '/images/vijai-kumar.jpg'
 description = 'Delivery leader in data and AI consulting, writing about running data and AI programs.'
 facts = [
   ['Now', 'Senior Program Manager, phData'],
   ['Based in', 'Bengaluru, India'],
-  ['Certified', 'PMP, SAFe SPC, CBAP'],
   ['Find me on', '[LinkedIn](https://www.linkedin.com/in/vijaikumarpm)'],
 ]
 +++
@@ -14,7 +14,7 @@ I'm Vijai Kumar, a delivery leader in data and AI consulting. I sit between the 
 
 For more than 15 years I've helped organizations take data and technology programs from an approved plan to a working system. Most of that work has been in master data management, data platforms (Azure, AWS and Snowflake) and delivery governance.
 
-I also coach. As a SAFe Practice Consultant I help teams plan and deliver at scale, and I mentor business analysts on working with stakeholders.
+I also coach teams on planning and delivering at scale, and mentor business analysts on working with stakeholders.
 
 ## The road here {#work}
 
@@ -28,12 +28,16 @@ I write about running data platform projects, AI and data governance, and data m
 
 [Articles](/posts/) are my own. [Roundups](/roundups/) point to other people's work worth your time. [Key concepts](/concepts/) explains the technical terms a program manager keeps hearing.
 
+## Outside work
+
+Away from work, life revolves around family, kids and the occasional attempt to make weekend plans. I'm naturally curious, enjoy learning new things and exploring ideas about what to build next.
+
 ## Introducing me somewhere?
 
 Copy this for an event page or a podcast.
 
 {{< bio >}}
-Vijai Kumar is a Senior Program Manager at phData who has spent more than 15 years delivering data and technology programs. Earlier roles include Deloitte and EY, and co-founding WizStreet. Vijai is PMP, SAFe SPC and CBAP certified, and writes about delivering data and AI programs at vijaikumarpm.com.
+Vijai Kumar is a Senior Program Manager at phData who has spent more than 15 years delivering data and technology programs. Earlier roles include Deloitte and EY, and co-founding WizStreet. Vijai writes about delivering data and AI programs at vijaikumarpm.com.
 {{< /bio >}}
 
 ## Say hello
