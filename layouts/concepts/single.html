@@ -1,0 +1,19 @@
+{{- define "main" }}
+<article>
+  <header class="title band"><div class="wrap"><h1>{{ .Title }}</h1><p>{{ .Description }}</p></div></header>
+  <div class="wrap body">
+    <div class="prose">
+      {{ .Content }}
+      {{- with .Params.hear }}
+      <h2>What you'll hear, and what it means</h2>
+      <dl class="hear">{{ range . }}<div><dt>“{{ index . 0 }}”</dt><dd>{{ index . 1 }}</dd></div>{{ end }}</dl>
+      {{- end }}
+      {{- with .Params.source }}<p class="meta">Checked against <a href="{{ index . 1 }}">{{ index . 0 }}</a>.</p>{{ end }}
+    </div>
+    {{- with .Params.ask }}
+    <aside><h2>Questions worth asking</h2><ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul></aside>
+    {{- end }}
+  </div>
+</article>
+<section class="wrap next"><p><a href="{{ "/concepts/" | relURL }}">All key concepts</a></p></section>
+{{- end }}

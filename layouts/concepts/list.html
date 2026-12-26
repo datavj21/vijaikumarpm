@@ -1,0 +1,19 @@
+{{- define "main" }}
+{{- $all := .RegularPages }}
+<div class="wrap page">
+  <header class="title"><h1>{{ .Title }}</h1><p>{{ .Description }}</p></header>
+  {{- range $layer := site.Params.layers }}
+  {{- $here := where $all "Params.layer" .id }}
+  {{- with $here }}
+  <section class="layer">
+    <div><h2>{{ $layer.name }}</h2><p>{{ $layer.about }}</p></div>
+    <ul>
+      {{- range .ByWeight }}
+      <li>{{ if .Params.planned }}<h3>{{ .Title }}</h3><p>{{ .Description }}</p><p class="meta">Full page to come</p>{{ else }}<h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3><p>{{ .Description }}</p>{{ end }}</li>
+      {{- end }}
+    </ul>
+  </section>
+  {{- end }}
+  {{- end }}
+</div>
+{{- end }}

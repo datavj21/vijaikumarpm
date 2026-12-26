@@ -57,6 +57,24 @@ disableKinds = ['taxonomy', 'term']
   end = "2011-05"
   when = "June 2010 to May 2011"
 
+# The groups on the Key concepts page, in order. A concept picks one with: layer = "platform"
+[[params.layers]]
+  id = "cloud"
+  name = "The cloud underneath"
+  about = "Who provides the computers and storage."
+[[params.layers]]
+  id = "platform"
+  name = "The data platform"
+  about = "Where data is stored, processed and queried."
+[[params.layers]]
+  id = "tool"
+  name = "The tools"
+  about = "What the team uses to move and shape data."
+[[params.layers]]
+  id = "pattern"
+  name = "The design"
+  about = "How the team decides to organize it all."
+
 # The five program stages. Posts pick from these with: stages = ["plan", "build"]
 [[params.stages]]
   id = "frame"
@@ -82,6 +100,10 @@ disableKinds = ['taxonomy', 'term']
   name = "Roundups"
   url = "/roundups/"
   weight = 20
+[[menu.main]]
+  name = "Key concepts"
+  url = "/concepts/"
+  weight = 25
 [[menu.main]]
   name = "Topics"
   url = "/topics/"

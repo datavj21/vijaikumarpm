@@ -1,0 +1,9 @@
+{{- define "main" }}
+<div class="wrap about">
+  <div class="prose"><h1>{{ .Title }}</h1>{{ .Content }}</div>
+  <aside class="facts">
+    {{ with .Params.photo }}<img src="{{ . | relURL }}" alt="Vijai Kumar">{{ end }}
+    <dl>{{ range .Params.facts }}<div><dt>{{ index . 0 }}</dt><dd>{{ index . 1 | markdownify }}</dd></div>{{ end }}</dl>
+  </aside>
+</div>
+{{- end }}

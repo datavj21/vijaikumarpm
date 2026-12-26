@@ -1,27 +1,42 @@
----
-title: "About"
-description: "Delivery leader in data and AI consulting, writing about running data and AI programs."
----
++++
+title = 'About'
+layout = 'about'
+description = 'Delivery leader in data and AI consulting, writing about running data and AI programs.'
+facts = [
+  ['Now', 'Senior Program Manager, phData'],
+  ['Based in', 'Bengaluru, India'],
+  ['Certified', 'PMP, SAFe SPC, CBAP'],
+  ['Find me on', '[LinkedIn](https://www.linkedin.com/in/vijaikumarpm)'],
+]
++++
 
-I'm Vijai Kumar, a delivery leader in data and AI consulting. For more than 15 years I've helped organisations take data and technology programs from an approved plan to a working system.
+I'm Vijai Kumar, a delivery leader in data and AI consulting. I sit between the people who want something from their data and the teams who have to build it.
 
-Most of my work has been in master data management, data platforms (Azure, AWS and Snowflake) and delivery governance, and I hold the PMP, SAFe SPC and CBAP certifications.
+For more than 15 years I've helped organizations take data and technology programs from an approved plan to a working system. Most of that work has been in master data management, data platforms (Azure, AWS and Snowflake) and delivery governance.
 
-## Where I've worked {#work}
+I also coach. As a SAFe Practice Consultant I help teams plan and deliver at scale, and I mentor business analysts on working with stakeholders.
+
+## The road here {#work}
+
+I trained as an engineer, co-founded a company in 2012, and have been in IT services and consulting since 2015.
 
 {{< work >}}
 
 ## What I write about
 
-I write about running data platform projects, AI and data governance, and data migration. I also write about bringing domain knowledge into data and AI work, through ontologies and semantic layers. An ontology sets out what the things in a business are and how they relate. A semantic layer gives everyone the same business definitions when they query the data.
+I write about running data platform projects, AI and data governance, and data migration. I also write about bringing domain knowledge into data and AI work, through ontologies and semantic layers.
 
-Pieces are grouped by [topic](/topics/). You'll find my own writing under [Articles](/posts/), and other people's work worth reading under [Roundups](/roundups/).
+[Articles](/posts/) are my own. [Roundups](/roundups/) point to other people's work worth your time. [Key concepts](/concepts/) explains the technical terms a program manager keeps hearing.
 
-## Where I'm based
+## Introducing me somewhere?
 
-Bengaluru, India.
+Copy this for an event page or a podcast.
 
-## Get in touch
+{{< bio >}}
+Vijai Kumar is a Senior Program Manager at phData who has spent more than 15 years delivering data and technology programs. Earlier roles include Deloitte and EY, and co-founding WizStreet. Vijai is PMP, SAFe SPC and CBAP certified, and writes about delivering data and AI programs at vijaikumarpm.com.
+{{< /bio >}}
+
+## Say hello
 
 The best place to reach me is [LinkedIn](https://www.linkedin.com/in/vijaikumarpm).
 
