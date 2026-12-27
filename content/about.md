@@ -18,7 +18,7 @@ I also coach teams on planning and delivering at scale, and mentor business anal
 
 ## The road here {#work}
 
-I trained as an engineer, co-founded a company in 2012, and have been in IT services and consulting since 2015.
+I trained as an engineer and started my career in IT services in 2010. I co-founded a company in 2012, and returned to IT services and consulting in 2015.
 
 {{< work >}}
 
