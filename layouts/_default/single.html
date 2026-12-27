@@ -19,6 +19,7 @@
   <div class="wrap body">
     <div class="prose">{{ .Content }}</div>
     {{- $parts := slice }}{{ if $piece }}{{ with .Fragments.Headings }}{{ $parts = (index . 0).Headings }}{{ end }}{{ end }}
+    {{- if lt (len $parts) 2 }}{{ $parts = slice }}{{ end }}
     {{- if or .Params.takeaways $parts }}
     <aside>
       {{- with .Params.takeaways }}<h2>In short</h2><ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul>{{ end }}
