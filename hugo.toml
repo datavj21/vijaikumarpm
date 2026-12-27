@@ -14,7 +14,7 @@ disableKinds = ['taxonomy', 'term']
   description = "Practical writing on delivering data and AI programs, for the people who run them."
   headline = "How data and AI programs get delivered"
   # The opening on the home page. Anything written as a [link](/address/) is shown as a dark bar.
-  statement = "Hi, I'm [Vijai Kumar](/about/), Sr.&nbsp;Program Manager at [phData](/about/#work)."
+  statement = "Hi, I'm [Vijai Kumar](/about/), Sr.&nbsp;Program&nbsp;Manager at [phData](/about/#work)."
   lead = "I help leaders turn data and AI investments into working programs that the business actually uses."
   linkedin = "https://www.linkedin.com/in/vijaikumarpm"
 
