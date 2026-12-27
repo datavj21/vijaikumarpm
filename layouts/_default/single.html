@@ -18,8 +18,15 @@
   </header>
   <div class="wrap body">
     <div class="prose">{{ .Content }}</div>
-    {{- with .Params.takeaways }}
-    <aside><h2>In short</h2><ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul></aside>
+    {{- $parts := slice }}{{ if $piece }}{{ with .Fragments.Headings }}{{ $parts = (index . 0).Headings }}{{ end }}{{ end }}
+    {{- if or .Params.takeaways $parts }}
+    <aside>
+      {{- with .Params.takeaways }}<h2>In short</h2><ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul>{{ end }}
+      {{- with $parts }}
+      <details class="contents" open><summary>In this article</summary><ul>{{ range . }}<li><a href="#{{ .ID }}">{{ .Title | safeHTML }}</a></li>{{ end }}</ul></details>
+      <script>if (matchMedia('(max-width:700px)').matches) document.currentScript.previousElementSibling.open = false</script>
+      {{- end }}
+    </aside>
     {{- end }}
   </div>
 </article>
