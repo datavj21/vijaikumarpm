@@ -36,5 +36,8 @@
   <p>Written by Vijai Kumar. The views here are my own and don't represent my employer.</p>
   <p>{{ with site.Params.linkedin }}<a href="{{ . }}">LinkedIn</a> {{ end }}<a href="{{ "/index.xml" | relURL }}">RSS feed</a> <span>© {{ now.Year }} Vijai Kumar</span></p>
 </footer>
+{{- if hugo.IsProduction }}{{ with site.Params.cloudflareAnalytics }}
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ . }}"}'></script>
+{{- end }}{{ end }}
 </body>
 </html>
