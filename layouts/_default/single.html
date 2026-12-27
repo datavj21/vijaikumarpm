@@ -16,21 +16,11 @@
       {{- end }}
     </div>
   </header>
-  {{- with .Params.short }}
-  <section class="short"><div class="wrap">
-    <h2>The short version</h2>
-    <dl>{{ range . }}<div><dt>{{ index . 0 }}</dt><dd>{{ index . 1 }}</dd></div>{{ end }}</dl>
-  </div></section>
-  {{- end }}
   <div class="wrap body">
     <div class="prose">{{ .Content }}</div>
-    {{- if .Params.short }}
-    {{- with .Fragments.Headings }}
-    <aside class="contents"><h2>In this article</h2><ul>{{ range (index . 0).Headings }}<li><a href="#{{ .ID }}">{{ .Title | safeHTML }}</a></li>{{ end }}</ul></aside>
-    {{- end }}
-    {{- else }}{{ with .Params.takeaways }}
+    {{- with .Params.takeaways }}
     <aside><h2>In short</h2><ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul></aside>
-    {{- end }}{{ end }}
+    {{- end }}
   </div>
 </article>
 {{- if $piece }}

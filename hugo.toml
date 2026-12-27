@@ -15,7 +15,7 @@ disableKinds = ['taxonomy', 'term']
   headline = "How data and AI programs get delivered"
   # The opening on the home page. Anything written as a [link](/address/) is shown as a dark bar.
   statement = "Hi, I'm [Vijai Kumar](/about/), Sr.&nbsp;Program&nbsp;Manager at [phData](/about/#work)."
-  lead = "I help leaders turn data and AI investments into working programs that the business actually uses."
+  lead = "I share practical insights on managing consulting tech programs, navigating complexity and driving business outcomes."
   linkedin = "https://www.linkedin.com/in/vijaikumarpm"
 
 # Where you've worked, newest first. Shown as a timeline on the About page.

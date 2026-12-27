@@ -6,10 +6,10 @@ description = 'Six words, five links and a free template, so every report means 
 topic = 'ontology'
 stages = ['plan', 'build', 'launch']
 readers = 'Project and program managers'
-short = [
-  ['The problem', 'Teams use the same words, such as "risk" and "milestone", for different things. The program report adds them up anyway, so its totals mislead.'],
-  ['What to do', 'Agree on six words and link them in a spreadsheet, so you can see which benefit is waiting for which decision.'],
-  ['What to ask', 'Which decision is holding up the most milestones, and who has to make it?'],
+takeaways = [
+  'Agree on six words first: milestone, risk, decision, dependency, owner and benefit.',
+  'Link them, so you can see which benefit is waiting for which decision.',
+  'Start in a spreadsheet. The agreed definitions are the hard part.',
 ]
 +++
 
