@@ -18,7 +18,7 @@ I also coach teams on planning and delivering at scale, and mentor business anal
 
 ## The road here {#work}
 
-I trained as an engineer and started my career in IT services in 2010. I co-founded a company in 2012, and returned to IT services and consulting in 2015.
+My career spans more than 15 years across IT services, a company I co-founded, and consulting at EY, Deloitte and now phData.
 
 {{< work >}}
 
