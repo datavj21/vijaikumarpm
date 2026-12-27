@@ -6,10 +6,11 @@ description = 'AI can count and summarize. It cannot fix teams that mean differe
 topic = 'delivery'
 stages = ['build', 'launch']
 readers = 'Project and program managers'
-takeaways = [
-  'Replace "completed" with three states: handed off, verified and accepted.',
-  'Let AI gather, count and draft. Choose the color yourself.',
-  'Ask the tool to list what has no evidence, not to reassure you.',
+featured = true
+short = [
+  ['The problem', 'A report can be green because teams use "completed" for work that nobody has checked. AI makes that report faster and more convincing, but no more accurate.'],
+  ['What to do', 'Report three numbers in place of one: handed off, verified and accepted. Let AI count and draft. Keep the overall color with a person.'],
+  ['What to ask', 'How much of the work marked "completed" has the business accepted, and where is the evidence?'],
 ]
 +++
 
@@ -40,6 +41,8 @@ Three states cover most of it:
 | Accepted | The business owner agrees that it does what was needed | The named owner | A dated approval |
 
 Take a customer data migration. When the load finishes, it is handed off. When the record counts and sample checks match the source, it is verified. When the sales operations lead agrees that the team can work from the new records, it is accepted. A report that says "migration completed" could mean any of the three, and the risk left in each is very different.
+
+{{< risk-left >}}
 
 ## Decide what AI may write
 
