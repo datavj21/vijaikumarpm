@@ -1,0 +1,10 @@
+{{- /* Each cell carries its column name, so phones can show a row as a labeled list. */ -}}
+{{- $head := index .THead 0 }}
+<table{{ with .Attributes.class }} class="{{ . }}"{{ end }}>
+<thead>{{ range .THead }}<tr>{{ range . }}<th{{ with .Alignment }} style="{{ printf "text-align:%s" . | safeCSS }}"{{ end }}>{{ .Text }}</th>{{ end }}</tr>{{ end }}</thead>
+<tbody>
+{{- range .TBody }}
+<tr>{{ range $i, $c := . }}<td data-label="{{ (index $head $i).Text | plainify | htmlUnescape }}"{{ with $c.Alignment }} style="{{ printf "text-align:%s" . | safeCSS }}"{{ end }}>{{ $c.Text }}</td>{{ end }}</tr>
+{{- end }}
+</tbody>
+</table>

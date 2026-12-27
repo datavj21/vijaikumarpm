@@ -14,8 +14,8 @@ disableKinds = ['taxonomy', 'term']
   description = "Practical writing on delivering data and AI programs, for the people who run them."
   headline = "How data and AI programs get delivered"
   # The opening on the home page. Anything written as a [link](/address/) is shown as a dark bar.
-  statement = "Hi, I'm [Vijai Kumar](/about/), Sr. Program Manager at [phData](/about/#work), working on data and AI programs."
-  lead = "I share practical insights on managing technology programs, navigating complexity and driving business outcomes."
+  statement = "Hi, I'm [Vijai Kumar](/about/), Sr.&nbsp;Program&nbsp;Manager at [phData](/about/#work)."
+  lead = "I share practical insights on managing consulting tech programs, navigating complexity and driving business outcomes."
   linkedin = "https://www.linkedin.com/in/vijaikumarpm"
 
 # Where you've worked, newest first. Shown as a timeline on the About page.
@@ -103,7 +103,7 @@ disableKinds = ['taxonomy', 'term']
 [[menu.main]]
   name = "Key concepts"
   url = "/concepts/"
-  weight = 25
+  weight = 35
 [[menu.main]]
   name = "Topics"
   url = "/topics/"

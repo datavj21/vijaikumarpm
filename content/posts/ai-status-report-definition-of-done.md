@@ -4,6 +4,7 @@ draft = false
 title = 'Your AI status report is only as good as your definition of done'
 description = 'AI can count and summarize. It cannot fix teams that mean different things by "done".'
 topic = 'delivery'
+featured = true
 stages = ['build', 'launch']
 readers = 'Project and program managers'
 takeaways = [

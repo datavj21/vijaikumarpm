@@ -6,14 +6,16 @@
       <h1>{{ site.Params.statement | markdownify }}</h1>
       <p>{{ site.Params.lead | markdownify }}</p>
     </div>
-    {{- with $all }}{{ partial "plan.html" (first 7 .) }}{{ end }}
+    {{- with $all }}{{ partial "plan.html" (first 7 (union (where . "Params.featured" true) .)) }}{{ end }}
   </div>
 </section>
 <section class="wrap questions">
   <h2>What are you trying to sort out?</h2>
   <ul>
     {{- range (where site.RegularPages "Section" "topics").ByWeight }}
+    {{- if where $all "Params.topic" .File.ContentBaseName }}
     <li><a href="{{ .RelPermalink }}"><strong>{{ .Params.question }}</strong><span>{{ .Title }}</span></a></li>
+    {{- end }}
     {{- end }}
   </ul>
 </section>

@@ -4,7 +4,7 @@
   {{- with .RegularPages.ByDate.Reverse }}
   <ul class="entries">{{ range . }}{{ partial "entry.html" . }}{{ end }}</ul>
   {{- else }}
-  <p>The first one is on its way. Until then, <a href="{{ "/topics/" | relURL }}">see the topics I'll be covering</a>.</p>
+  <p>The first one is on its way. Until then, <a href="{{ "/topics/" | relURL }}">see the topics I write about</a>.</p>
   {{- end }}
 </div>
 {{- end }}

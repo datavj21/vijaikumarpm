@@ -9,8 +9,8 @@
   <ol>
     {{- range . }}
     {{- $b := partial "span.html" . }}
-    <li data-stages="{{ delimit (.Params.stages | default slice) " " }}">
-      <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+    <li{{ if .Params.featured }} class="lead"{{ end }} data-stages="{{ delimit (.Params.stages | default slice) " " }}">
+      {{ if .Params.featured }}<div><a href="{{ .RelPermalink }}">{{ .Title }}</a><p>{{ .Description }}</p></div>{{ else }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}
       <div class="cols track" aria-hidden="true"><i class="bar {{ .Type }}" style="grid-column:{{ $b.start }}/{{ $b.end }}">{{ cond (eq .Type "roundups") "Roundup" "Article" }}</i></div>
     </li>
     {{- end }}
