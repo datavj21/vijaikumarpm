@@ -17,6 +17,8 @@ disableKinds = ['taxonomy', 'term']
   statement = "Hi, I'm [Vijai Kumar](/about/), Sr.&nbsp;Program&nbsp;Manager at [phData](/about/#work)."
   lead = "I share practical insights on managing consulting tech programs, navigating complexity and driving business outcomes."
   linkedin = "https://www.linkedin.com/in/vijaikumarpm"
+  # Counts visits with Cloudflare Web Analytics (no cookies). This token is public. Empty it to stop counting.
+  cloudflareAnalytics = "a4f397bb162d4dc9a70f2f6136e35365"
 
 # Where you've worked, newest first. Shown as a timeline on the About page.
 # Leave "end" empty for the job you have now.
