@@ -45,3 +45,5 @@ Vijai Kumar is a Senior Program Manager at phData who has spent more than 15 yea
 The best place to reach me is [LinkedIn](https://www.linkedin.com/in/vijaikumarpm).
 
 The views here are my own and don't represent my employer.
+
+This site counts visits without cookies.
