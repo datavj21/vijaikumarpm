@@ -42,6 +42,8 @@ Three states cover most of it:
 
 Take a customer data migration. When the load finishes, it is handed off. When the record counts and sample checks match the source, it is verified. When the sales operations lead agrees that the team can work from the new records, it is accepted. A report that says "migration completed" could mean any of the three, and the risk left in each is very different.
 
+{{< risk-left >}}
+
 ## Decide what AI may write
 
 Once the words are fixed, AI becomes useful. Give it the gathering and keep the judgment.
